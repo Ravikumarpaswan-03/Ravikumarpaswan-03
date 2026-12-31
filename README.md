@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**Ravikumarpaswan-03/Ravikumarpaswan-03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ravikumar Paswan 👋
 
-Here are some ideas to get you started:
+🎓 M.Sc. Computer Science Student (2025–2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Full-Stack AI Developer
+
+## About Me
+- Interested in Full-Stack Development and Artificial Intelligence.
+- Learning by building practical projects.
+- Exploring Generative AI, LLMs and RAG.
+- Open to internship opportunities.
+
+## Projects
+- Placement Cell Portal
+- OJT Progress Tracker
+
+## Technical Interests
+- HTML, CSS, JavaScript
+- React.js
+- Java and Python
+- Node.js and Express.js
+- Databases
+- Generative AI
+
+## Currently Learning
+- Full-Stack Development
+- Generative AI
+- Retrieval-Augmented Generation (RAG)
+
+## Connect With Me
+- GitHub: https://github.com/Ravikumarpaswan-03
